@@ -480,6 +480,6 @@ slide_number(s, 10, TOTAL)
 
 
 # ── 저장 ─────────────────────────────────────────────────
-out = "/home/user/machine_learnig/시계열_결측치처리_발표.pptx"
+out = "./시계열_결측치처리_발표.pptx"
 prs.save(out)
 print(f"저장 완료: {out}")
